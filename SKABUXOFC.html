@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKA Bux</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#050505;
+    color:white;
+    font-family:'Orbitron',sans-serif;
+}
+
+header{
+    text-align:center;
+    padding:40px;
+    border-bottom:2px solid #ffd700;
+    box-shadow:0 0 20px #ffd700;
+}
+
+.logo{
+    font-size:70px;
+    color:#ffd700;
+    text-shadow:
+        0 0 10px #ffd700,
+        0 0 20px #ffd700,
+        0 0 40px #ffae00;
+}
+
+.sub{
+    margin-top:10px;
+    color:#ccc;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:30px 0;
+}
+
+.card{
+    position:relative;
+    height:300px;
+    border:2px solid #ffd700;
+    border-radius:20px;
+    overflow:hidden;
+    margin-bottom:30px;
+    background-size:cover;
+    background-position:center;
+    box-shadow:
+        0 0 15px #ffd700,
+        0 0 40px rgba(255,215,0,.4);
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+        90deg,
+        rgba(0,0,0,.2),
+        rgba(0,0,0,.85)
+    );
+}
+
+.content{
+    position:absolute;
+    right:40px;
+    top:50%;
+    transform:translateY(-50%);
+    text-align:right;
+}
+
+.content h2{
+    font-size:50px;
+    color:#ffd700;
+    text-shadow:0 0 15px #ffd700;
+}
+
+.content p{
+    margin:15px 0;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 30px;
+    background:#ffd700;
+    color:black;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    box-shadow:0 0 20px #ffd700;
+}
+
+.blox{
+    background-image:url("BLOX_FRUITS.jpg");
+}
+
+.nights{
+    background-image:url("99_NIGHTS.jpg");
+}
+
+.garden{
+    background-image:url("GROW_A_GARDEN.jpg");
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:2px solid #ffd700;
+    color:#999;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1 class="logo">SKA Bux</h1>
+    <p class="sub">As Melhores Contas Pelo Melhor Preço</p>
+</header>
+
+<div class="container">
+
+    <div class="card blox">
+        <div class="overlay"></div>
+        <div class="content">
+            <h2>BLOX FRUITS</h2>
+            <p>Contas com alto progresso.</p>
+            <a href="https://discord.gg/HKcQa2ZG" target="_blank" class="btn">Comprar</a>
+        </div>
+    </div>
+
+    <div class="card nights">
+        <div class="overlay"></div>
+        <div class="content">
+            <h2>99 NIGHTS</h2>
+            <p>Contas avançadas.</p>
+            <a href="https://discord.gg/HKcQa2ZG" target="_blank" class="btn">Comprar</a>
+        </div>
+    </div>
+
+    <div class="card garden">
+        <div class="overlay"></div>
+        <div class="content">
+            <h2>GROW A GARDEN</h2>
+            <p>Itens e progresso raros.</p>
+            <a href="https://discord.gg/HKcQa2ZG" target="_blank" class="btn">Comprar</a>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 SKA Bux
+</footer>
+
+</body>
+</html>
